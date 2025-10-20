@@ -71,7 +71,7 @@ export function ContactForm() {
               <FormControl>
                 <Input placeholder="Nome" {...field} className="bg-white/90 text-gray-900 border-transparent placeholder:text-gray-500 focus:bg-white focus:ring-primary" />
               </FormControl>
-              <FormMessage />
+              <FormMessage className="text-white" />
             </FormItem>
           )}
         />
@@ -83,7 +83,7 @@ export function ContactForm() {
               <FormControl>
                 <Input placeholder="E-mail" {...field} className="bg-white/90 text-gray-900 border-transparent placeholder:text-gray-500 focus:bg-white focus:ring-primary" />
               </FormControl>
-              <FormMessage />
+              <FormMessage className="text-white" />
             </FormItem>
           )}
         />
@@ -99,7 +99,7 @@ export function ContactForm() {
                   className="bg-white/90 text-gray-900 border-transparent min-h-[120px] placeholder:text-gray-500 focus:bg-white focus:ring-primary"
                 />
               </FormControl>
-              <FormMessage />
+              <FormMessage className="text-white" />
             </FormItem>
           )}
         />
