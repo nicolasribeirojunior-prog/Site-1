@@ -8,7 +8,8 @@ export default function About() {
   const profileImage = PlaceHolderImages.find(p => p.id === 'roberto-profile');
 
   return (
-    <section id="sobre-mim" className="py-20 md:py-32 bg-white text-gray-800">
+    <section id="sobre-mim" className="relative py-20 md:py-32 text-gray-800 overflow-hidden">
+      <div className="absolute inset-0 bg-gradient-to-br from-gray-50 via-white to-gray-100 animated-gradient -z-10"></div>
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
           <div className="relative aspect-[4/5] rounded-lg overflow-hidden shadow-2xl">
