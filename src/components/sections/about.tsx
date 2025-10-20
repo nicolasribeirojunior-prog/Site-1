@@ -9,7 +9,7 @@ export default function About() {
 
   return (
     <section id="sobre-mim" className="relative py-20 md:py-32 text-gray-800 overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-br from-gray-50 via-white to-gray-100 animated-gradient -z-10"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-gray-100 via-gray-50 to-gray-200 animated-gradient -z-10"></div>
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
           <div className="relative aspect-[4/5] rounded-lg overflow-hidden shadow-2xl">
