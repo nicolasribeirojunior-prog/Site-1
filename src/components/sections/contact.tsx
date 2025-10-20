@@ -10,13 +10,13 @@ const socialLinks = [
 
 export default function Contact() {
   return (
-    <section id="contato" className="py-20 md:py-32 bg-red-950/80 text-white">
+    <section id="contato" className="py-20 md:py-32 bg-card text-white">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-4xl md:text-5xl font-black mb-4">
             Entre em Contato
           </h2>
-          <p className="text-lg text-red-200 mb-12">
+          <p className="text-lg text-muted-foreground mb-12">
             Pronto para começar sua transformação? Envie uma mensagem.
           </p>
         </div>
@@ -28,7 +28,7 @@ export default function Contact() {
                 key={index}
                 href={link.href}
                 aria-label={link['aria-label']}
-                className="text-red-200 hover:text-white hover:scale-110 transition-all duration-300"
+                className="text-muted-foreground hover:text-primary hover:scale-110 transition-all duration-300"
               >
                 <link.icon size={28} />
               </a>

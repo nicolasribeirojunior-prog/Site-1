@@ -22,7 +22,7 @@ export async function generateMotivationalQuotes(): Promise<MotivationalQuotesOu
 const prompt = ai.definePrompt({
   name: 'motivationalQuotesPrompt',
   output: {schema: MotivationalQuotesOutputSchema},
-  prompt: `You are a fitness and motivational expert. Generate 5 short, one-sentence motivational quotes related to fitness and exercise. The response should be a JSON array of strings. Do not include the author of the quote.\n\nFor example:\n{
+  prompt: `You are a fitness and motivational expert. Generate 10 short, one-sentence motivational quotes related to fitness and exercise. The response should be a JSON array of strings. Do not include the author of the quote.\n\nFor example:\n{
   "quotes": [
     "Discipline is what transforms.",
     "Sem esforço, não há resultado.",
