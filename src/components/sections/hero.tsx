@@ -62,7 +62,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-grid-white/[0.05] [mask-image:linear-gradient(to_bottom,white_5%,transparent_80%)]"></div>
         <div className="relative z-10 container mx-auto px-4 flex flex-col items-center gap-8">
             <h1 className="text-7xl md:text-9xl lg:text-[10rem] font-black uppercase tracking-tighter">
-                Roberto <span className="text-primary">Fitness</span>
+                Roberto <span className="text-primary">Personal</span>
             </h1>
             <p className="max-w-2xl text-lg md:text-xl text-muted-foreground">
                 Transformando corpos e mentalidades através da disciplina e treinos personalizados.

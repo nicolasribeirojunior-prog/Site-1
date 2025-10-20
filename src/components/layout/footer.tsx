@@ -28,7 +28,7 @@ export default function Footer() {
           ))}
         </div>
         <p className="text-sm mb-2">
-          © {currentYear} Roberto Fitness – Todos os direitos reservados.
+          © {currentYear} Roberto Personal – Todos os direitos reservados.
         </p>
         <a
           href="#inicio"

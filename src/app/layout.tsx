@@ -5,7 +5,7 @@ import { Toaster } from '@/components/ui/toaster';
 import ScrollProgress from '@/components/scroll-progress';
 
 export const metadata: Metadata = {
-  title: 'Roberto Fitness',
+  title: 'Roberto Personal',
   description: 'Biografia e consultoria de Roberto, personal trainer e preparador físico.',
 };
 

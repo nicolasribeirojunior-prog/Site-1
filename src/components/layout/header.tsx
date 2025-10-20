@@ -36,7 +36,7 @@ export default function Header() {
         <div className="flex items-center justify-between h-20">
           <a href="#inicio" className="flex items-center gap-2 text-2xl font-black uppercase tracking-wider">
             <Dumbbell className="text-primary" size={28} />
-            Roberto <span className="text-primary">Fitness</span>
+            Roberto <span className="text-primary">Personal</span>
           </a>
           <nav className="hidden md:flex items-center space-x-8">
             {navLinks.map((link) => (
