@@ -3,7 +3,7 @@ import { Instagram, Mail, Phone } from 'lucide-react';
 
 const socialLinks = [
   { icon: Instagram, href: 'https://instagram.com', 'aria-label': 'Instagram', target: '_blank' },
-  { icon: Phone, href: 'https://wa.me/5511999999999', 'aria-label': 'WhatsApp', target: '_blank' },
+  { icon: Phone, href: 'https://wa.me/5511972281006', 'aria-label': 'WhatsApp', target: '_blank' },
   { icon: Mail, href: 'mailto:contato@robertofitness.com', 'aria-label': 'Email' },
 ];
 
