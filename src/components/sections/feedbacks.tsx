@@ -38,12 +38,13 @@ const allFeedbacks = [
   { name: 'Thiago', text: 'O plano alimentar junto com o treino foi o diferencial. Recomendo!' },
   { name: 'Isabela', text: 'Nunca pensei que gostaria tanto de musculação. Obrigada, Roberto!' },
   { name: 'Rodrigo', text: 'Um profissional que inspira confiança desde o primeiro dia.' },
+  { name: 'Vanessa', text: 'Didática e treinos que desafiam na medida certa. Excelente!' },
 ];
 
 export default function Feedbacks() {
     const [isOpen, setIsOpen] = useState(false)
-  const initialFeedbacks = allFeedbacks.slice(0, 10);
-  const remainingFeedbacks = allFeedbacks.slice(10);
+  const initialFeedbacks = allFeedbacks.slice(0, 9);
+  const remainingFeedbacks = allFeedbacks.slice(9);
 
   return (
     <section id="feedbacks" className="py-20 md:py-32 bg-background">
