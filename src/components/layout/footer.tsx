@@ -2,9 +2,9 @@
 import { Instagram, Mail, Phone } from 'lucide-react';
 
 const socialLinks = [
-  { icon: Instagram, href: '#', 'aria-label': 'Instagram' },
-  { icon: Phone, href: '#', 'aria-label': 'WhatsApp' },
-  { icon: Mail, href: '#', 'aria-label': 'Email' },
+  { icon: Instagram, href: 'https://instagram.com', 'aria-label': 'Instagram', target: '_blank' },
+  { icon: Phone, href: 'https://wa.me/5511999999999', 'aria-label': 'WhatsApp', target: '_blank' },
+  { icon: Mail, href: 'mailto:contato@robertofitness.com', 'aria-label': 'Email' },
 ];
 
 export default function Footer() {
@@ -19,6 +19,8 @@ export default function Footer() {
               key={index}
               href={link.href}
               aria-label={link['aria-label']}
+              target={link.target || '_self'}
+              rel="noopener noreferrer"
               className="text-muted-foreground hover:text-primary transition-colors duration-300"
             >
               <link.icon size={20} />
