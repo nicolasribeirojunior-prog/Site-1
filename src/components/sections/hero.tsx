@@ -58,10 +58,10 @@ function MotivationalQuotes() {
 
 export default function Hero() {
   return (
-    <section id="inicio" className="relative h-screen flex items-center justify-center text-center bg-background">
+    <section id="inicio" className="relative min-h-[90vh] flex items-center justify-center text-center bg-background">
         <div className="absolute inset-0 bg-grid-white/[0.05] [mask-image:linear-gradient(to_bottom,white_5%,transparent_80%)]"></div>
         <div className="relative z-10 container mx-auto px-4 flex flex-col items-center gap-8">
-            <h1 className="text-6xl md:text-8xl lg:text-9xl font-black uppercase tracking-tighter">
+            <h1 className="text-7xl md:text-9xl lg:text-[10rem] font-black uppercase tracking-tighter">
                 Roberto <span className="text-primary">Fitness</span>
             </h1>
             <p className="max-w-2xl text-lg md:text-xl text-muted-foreground">
