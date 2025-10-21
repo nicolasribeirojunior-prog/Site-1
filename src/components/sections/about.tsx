@@ -1,4 +1,3 @@
-
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
@@ -29,7 +28,7 @@ export default function About() {
             <h2 className="text-4xl md:text-5xl font-black text-gray-900">
               Quem <span className="text-primary">Sou Eu</span>
             </h2>
-            <div className="space-y-4 text-base md:text-lg text-gray-600">
+            <div className="space-y-4 text-lg md:text-xl text-gray-700">
                 <p>
                     Sou Roberto, personal trainer e preparador físico com quase 10 anos de experiência no mundo fitness. Sou formado em Educação Física pela Universidade de São Paulo (USP), uma das instituições mais renomadas do país.
                 </p>
