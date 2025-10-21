@@ -4,7 +4,7 @@
 import { useState } from 'react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { ChevronDown } from 'lucide-react';
+import { ChevronDown, Star } from 'lucide-react';
 import {
   Collapsible,
   CollapsibleContent,
@@ -41,6 +41,14 @@ const allFeedbacks = [
   { name: 'Vanessa', text: 'Didática e treinos que desafiam na medida certa. Excelente!' },
 ];
 
+const FiveStars = () => (
+    <div className="flex gap-1 text-yellow-400 mb-2">
+        {Array(5).fill(0).map((_, i) => (
+            <Star key={i} size={16} fill="currentColor" />
+        ))}
+    </div>
+)
+
 export default function Feedbacks() {
     const [isOpen, setIsOpen] = useState(false)
   const initialFeedbacks = allFeedbacks.slice(0, 9);
@@ -56,6 +64,7 @@ export default function Feedbacks() {
           {initialFeedbacks.map((feedback, index) => (
             <Card key={index} className="bg-card text-card-foreground border-border/50 shadow-lg hover:shadow-primary/20 hover:-translate-y-1 transition-all duration-300">
               <CardContent className="p-6 text-left">
+                <FiveStars />
                 <p className="italic text-foreground/90">"{feedback.text}"</p>
                 <p className="mt-4 font-bold text-primary text-right">- {feedback.name}</p>
               </CardContent>
@@ -69,6 +78,7 @@ export default function Feedbacks() {
               {remainingFeedbacks.map((feedback, index) => (
                  <Card key={index} className="bg-card text-card-foreground border-border/50 shadow-lg hover:shadow-primary/20 hover:-translate-y-1 transition-all duration-300">
                     <CardContent className="p-6 text-left">
+                    <FiveStars />
                     <p className="italic text-foreground/90">"{feedback.text}"</p>
                     <p className="mt-4 font-bold text-primary text-right">- {feedback.name}</p>
                     </CardContent>
